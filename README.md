@@ -8,4 +8,4 @@ Final-year **B.Sc. Computer Science** student from Mumbai.
 
 ### 📫 Connect
 - 📧 [dubetushar149@gmail.com](mailto:dubetushar149@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com) *(Update with your profile link once created)*
+- 💼 [LinkedIn](www.linkedin.com/in/tushar-dube-10139736a)
